@@ -1,0 +1,551 @@
+movie_id,title,genres,year,rating,director
+1,Movie 1,Comedy,2011,8.1,Steven Spielberg
+2,Movie 2,,2016,,Bong Joon Ho
+3,Movie 3,"Animation,Action,Romance",1987,7.1,Christopher Nolan
+4,Movie 4 ,,1982,8.5,Steven Spielberg
+5, Movie 5,Romance,1984,5.8,Greta Gerwig
+6,Movie 6,Sci-Fi | Comedy | Fantasy,1991,6.6,Steven Spielberg
+7, Movie 7,Animation,1984,4.8,Bong Joon Ho
+8,Movie 8,"Fantasy , Thriller",2013,8.6,Steven Spielberg
+9,Movie 9,"Fantasy,Horror",2004,4.6,Greta Gerwig
+10,Movie 10,Animation,2012,8.0,Ridley Scott
+11,Movie 11 ,Action|Comedy|Fantasy,1980,8.4,Bong Joon Ho
+12, Movie 12,"Fantasy,Adventure",2023,8.7,Taika Waititi
+13, Movie 13 ,Romance,2000,9.4,Bong Joon Ho
+14,Movie 14,Mystery,1987,8.9,Christopher Nolan
+15,Movie 15,Crime,2018,6.4,Greta Gerwig
+16, Movie 16,Drama|Action,1982,6.3,Ridley Scott
+17,Movie 17,Drama,1994,5.4,Bong Joon Ho
+18,Movie 18 ,Romance|Thriller,1992,5.5,Christopher Nolan
+19,Movie 19,"Adventure,Sci-Fi",1990,7.2,Quentin Tarantino
+20,Movie 20 ,,1992,8.9,James Cameron
+21, Movie 21,"Horror , Adventure",2014,7.1,Bong Joon Ho
+22,Movie 22,Adventure | Thriller,2022,6.8,Martin Scorsese
+23,Movie 23,Sci-Fi|Horror,1980,8.7,Christopher Nolan
+24,Movie 24,"Thriller,Action",2014,9.1,Taika Waititi
+25,Movie 25 ,"Romance,Thriller,Sci-Fi",2008,8.2,
+26,Movie 26,"Comedy,Fantasy,Crime",2013,8.7,
+27,Movie 27,Comedy,2021,4.7,Denis Villeneuve
+28,Movie 28,Crime,1986,8.9,Martin Scorsese
+29, Movie 29,Thriller,2003,8.9,Chloe Zhao
+30, Movie 30,Sci-Fi | Romance | Horror,1987,5.0,Martin Scorsese
+31,Movie 31,Comedy | Romance | Horror,1997,5.7,Bong Joon Ho
+32, Movie 32 ,Action | Crime | Sci-Fi,2021,9.5,Bong Joon Ho
+33,Movie 33,Animation|Sci-Fi|Adventure,1981,6.7,Christopher Nolan
+34, Movie 34,Sci-Fi,2015,8.1,Ridley Scott
+35,Movie 35,"Comedy,Thriller,Sci-Fi",2000,8.9,Greta Gerwig
+36,Movie 36,Fantasy,2016,9.3,Ridley Scott
+37, Movie 37,Animation | Crime | Horror,1991,4.7,Steven Spielberg
+38,Movie 38,"Fantasy , Mystery",1980,9.2,Denis Villeneuve
+39,Movie 39,"Romance,Adventure",2007,7.0,Steven Spielberg
+40,Movie 40 ,,2007,5.5,Greta Gerwig
+41,Movie 41,Sci-Fi|Mystery,1994,8.2,Greta Gerwig
+42,Movie 42,Comedy|Crime,1993,5.8,Martin Scorsese
+43, Movie 43,"Fantasy , Action",2008,5.5,Quentin Tarantino
+44,Movie 44,Horror | Mystery,1980,7.4,James Cameron
+45,Movie 45,Action|Animation,2001,,Patty Jenkins
+46, Movie 46,Mystery|Animation|Fantasy,2020,,Ridley Scott
+47, Movie 47,"Adventure,Fantasy,Crime",2005,4.6,Denis Villeneuve
+48,Movie 48,Drama|Thriller|Animation,2004,7.9,Ridley Scott
+49,Movie 49,Action | Adventure,2005,6.7,Patty Jenkins
+50,Movie 50 ,Comedy|Horror|Thriller,1989,,Patty Jenkins
+51, Movie 51,Romance,2000,5.0,Denis Villeneuve
+52,Movie 52,,2004,6.9,James Cameron
+53, Movie 53,"Adventure,Thriller",1999,9.2,Denis Villeneuve
+54,Movie 54,"Comedy , Thriller",2012,7.9,James Cameron
+55,Movie 55 ,"Thriller , Romance",1989,8.9,Chloe Zhao
+56, Movie 56,"Animation , Sci-Fi",2022,4.9,Greta Gerwig
+57,Movie 57,"Drama , Fantasy",1983,4.5,Steven Spielberg
+58,Movie 58,"Fantasy , Adventure , Action",2005,9.1,Steven Spielberg
+59,Movie 59,"Action,Comedy",1997,7.1,Denis Villeneuve
+60,Movie 60 ,Sci-Fi | Crime,1988,8.2,Patty Jenkins
+61,Movie 61,"Crime,Adventure",1991,6.3,Christopher Nolan
+62,Movie 62,,1990,8.4,Denis Villeneuve
+63, Movie 63,Sci-Fi,2004,5.9,Greta Gerwig
+64,Movie 64,Crime,1980,8.3,Quentin Tarantino
+65,Movie 65,Animation|Action,1990,7.9,Christopher Nolan
+66,Movie 66,Adventure,1994,9.2,Greta Gerwig
+67,Movie 67,"Action,Mystery",1990,7.2,Bong Joon Ho
+68,Movie 68,Action,2012,7.2,Christopher Nolan
+69,Movie 69,Animation|Mystery,1980,5.9,Steven Spielberg
+70,Movie 70,"Sci-Fi,Thriller,Comedy",2000,7.3,Martin Scorsese
+71, Movie 71,Thriller | Comedy | Adventure,2002,7.7,Taika Waititi
+72,Movie 72,"Action , Drama",2014,7.0,Denis Villeneuve
+73, Movie 73,Horror | Sci-Fi | Romance,2004,6.3,Taika Waititi
+74,Movie 74,"Sci-Fi,Mystery",2021,6.1,Chloe Zhao
+75,Movie 75,Comedy,1990,6.5,Ridley Scott
+76, Movie 76,"Adventure , Comedy , Mystery",1984,6.7,Quentin Tarantino
+77,Movie 77 ,"Comedy,Animation",2008,9.0,Chloe Zhao
+78,Movie 78,"Fantasy , Adventure",1982,,Greta Gerwig
+79,Movie 79,"Crime , Adventure",1995,,Chloe Zhao
+80,Movie 80,Drama | Sci-Fi,1994,5.9,James Cameron
+81,Movie 81,Romance | Action,2002,7.6,Ridley Scott
+82,Movie 82 ,Adventure|Romance,1994,7.4,Martin Scorsese
+83,Movie 83,Action | Mystery | Romance,2006,5.8,Greta Gerwig
+84,Movie 84,"Action , Drama , Thriller",1986,7.1,Bong Joon Ho
+85, Movie 85 ,Animation | Adventure,2022,5.1,Bong Joon Ho
+86,Movie 86,Action | Adventure | Mystery,1997,8.0,Bong Joon Ho
+87,Movie 87,"Fantasy , Drama , Action",2004,6.0,James Cameron
+88, Movie 88,Thriller,2003,9.4,Martin Scorsese
+89,Movie 89,Action | Mystery | Romance,1996,8.1,Quentin Tarantino
+90,Movie 90,Crime|Fantasy,2017,5.3,Chloe Zhao
+91, Movie 91,Drama | Horror,1995,7.9,Taika Waititi
+92,Movie 92,"Adventure , Thriller , Crime",1991,,Greta Gerwig
+93, Movie 93,Adventure,2022,6.2,Bong Joon Ho
+94,Movie 94,Action | Adventure,1997,5.1,Greta Gerwig
+95,Movie 95,Crime,1985,7.5,Denis Villeneuve
+96,Movie 96,Romance,2012,7.2,Patty Jenkins
+97,Movie 97,"Adventure , Comedy , Romance",2000,8.4,Greta Gerwig
+98,Movie 98 ,"Crime , Drama , Mystery",2013,7.5,
+99,Movie 99,Romance,1990,5.4,Greta Gerwig
+100,Movie 100,"Comedy , Romance , Sci-Fi",2006,5.1,Bong Joon Ho
+101,Movie 101,Adventure|Animation|Fantasy,1984,8.8,Quentin Tarantino
+102,Movie 102,Horror,2023,7.9,Martin Scorsese
+103,Movie 103 ,Comedy,1996,9.2,Patty Jenkins
+104,Movie 104,Crime,1986,6.8,Christopher Nolan
+105, Movie 105,"Thriller , Drama",2011,6.0,Bong Joon Ho
+106,Movie 106,Adventure,1996,,Christopher Nolan
+107,Movie 107,"Action,Thriller,Drama",2017,8.9,Martin Scorsese
+108,Movie 108,Sci-Fi,1983,5.6,Chloe Zhao
+109,Movie 109,Sci-Fi,2003,6.0,Steven Spielberg
+110,Movie 110 ,Sci-Fi|Action|Horror,2017,4.6,Patty Jenkins
+111, Movie 111,"Thriller,Romance",1999,9.3,Quentin Tarantino
+112,Movie 112,Mystery,2019,,Denis Villeneuve
+113, Movie 113,Horror|Action|Crime,1987,9.2,Denis Villeneuve
+114, Movie 114,Sci-Fi,2018,9.5,Denis Villeneuve
+115,Movie 115 ,Romance,2010,7.0,Taika Waititi
+116, Movie 116,Romance,1981,8.3,Christopher Nolan
+117,Movie 117,Romance|Comedy|Adventure,1991,9.5,Ridley Scott
+118,Movie 118,Mystery|Animation,2001,8.1,James Cameron
+119,Movie 119 ,Fantasy | Drama | Action,2002,7.0,Chloe Zhao
+120,Movie 120,Thriller,2018,9.1,Taika Waititi
+121,Movie 121,,1992,6.1,Martin Scorsese
+122,Movie 122,,1999,5.4,James Cameron
+123,Movie 123,Horror | Action | Comedy,1992,6.2,Ridley Scott
+124,Movie 124,Romance|Fantasy,1987,4.8,Chloe Zhao
+125,Movie 125,Comedy,1986,6.7,Martin Scorsese
+126,Movie 126,Thriller | Romance | Mystery,2014,8.7,Chloe Zhao
+127,Movie 127 ,Romance|Fantasy,1987,5.7,Quentin Tarantino
+128,Movie 128,"Action , Romance , Fantasy",1985,7.2,Steven Spielberg
+129,Movie 129,"Mystery , Drama , Adventure",1985,8.3,Martin Scorsese
+130,Movie 130,"Adventure,Comedy",1986,5.0,Taika Waititi
+131,Movie 131,Romance,2024,9.1,Chloe Zhao
+132,Movie 132,Drama|Animation,2006,5.7,Denis Villeneuve
+133,Movie 133,"Adventure,Comedy,Romance",1988,8.1,Christopher Nolan
+134,Movie 134 ,"Horror , Crime",1983,8.1,Martin Scorsese
+135,Movie 135,Animation|Comedy,2022,4.7,James Cameron
+136,Movie 136,Drama,1990,,Denis Villeneuve
+137,Movie 137,Romance,2006,,Chloe Zhao
+138,Movie 138,Sci-Fi|Animation|Comedy,2014,8.7,Taika Waititi
+139,Movie 139,Fantasy | Romance | Action,2004,7.7,Martin Scorsese
+140,Movie 140,Adventure,2009,5.4,James Cameron
+141,Movie 141,Comedy,1989,,Christopher Nolan
+142,Movie 142,"Comedy , Sci-Fi , Horror",1983,8.5,Chloe Zhao
+143,Movie 143 ,Fantasy,2021,7.0,Christopher Nolan
+144,Movie 144,Drama | Mystery,2000,5.9,Greta Gerwig
+145,Movie 145 ,"Crime,Horror",2007,6.3,Steven Spielberg
+146,Movie 146,Mystery,2021,7.6,Chloe Zhao
+147, Movie 147,Animation|Adventure|Comedy,2023,4.8,Christopher Nolan
+148,Movie 148 ,Adventure|Action,2011,5.1,Quentin Tarantino
+149, Movie 149,"Sci-Fi,Thriller",2022,5.9,Greta Gerwig
+150,Movie 150,Drama,1984,5.9,
+151,Movie 151 ,Comedy|Drama,1980,6.9,Quentin Tarantino
+152,Movie 152,Horror | Animation | Action,1995,5.4,Greta Gerwig
+153,Movie 153,Horror,2002,9.0,Greta Gerwig
+154,Movie 154 ,Crime|Animation|Drama,2002,5.8,Christopher Nolan
+155,Movie 155 ,"Adventure , Thriller , Action",2012,4.8,Chloe Zhao
+156,Movie 156,Fantasy|Sci-Fi|Animation,1988,,
+157,Movie 157,Crime | Mystery,1994,8.1,Christopher Nolan
+158,Movie 158,,2010,4.6,Ridley Scott
+159, Movie 159,Crime|Sci-Fi,2011,6.3,Chloe Zhao
+160,Movie 160 ,Crime,2004,7.4,Quentin Tarantino
+161,Movie 161,Romance,2013,8.4,Martin Scorsese
+162, Movie 162,Thriller|Adventure,2021,7.3,Bong Joon Ho
+163,Movie 163 ,Romance,1998,,Taika Waititi
+164,Movie 164,"Adventure , Crime",1996,6.8,Christopher Nolan
+165, Movie 165,"Fantasy , Horror",2018,7.9,Bong Joon Ho
+166,Movie 166,Action | Thriller | Animation,2019,5.2,Chloe Zhao
+167,Movie 167 ,Thriller|Fantasy|Crime,2004,6.8,Greta Gerwig
+168,Movie 168,"Fantasy,Drama",1989,6.3,Bong Joon Ho
+169,Movie 169,Crime|Drama|Thriller,1982,4.9,Chloe Zhao
+170,Movie 170,Sci-Fi,1983,7.0,Chloe Zhao
+171, Movie 171 ,Comedy|Horror|Drama,1983,5.3,Patty Jenkins
+172,Movie 172,Horror|Crime,2012,8.5,Greta Gerwig
+173,Movie 173,Fantasy|Animation,1988,7.6,James Cameron
+174,Movie 174,Fantasy,1995,8.6,Chloe Zhao
+175,Movie 175,Crime | Horror,2019,4.7,Denis Villeneuve
+176,Movie 176,Horror | Drama | Thriller,1981,8.2,Greta Gerwig
+177,Movie 177 ,Mystery|Drama,1991,7.7,Greta Gerwig
+178,Movie 178,Thriller|Sci-Fi,2007,5.2,Greta Gerwig
+179,Movie 179,"Mystery , Fantasy",1997,5.3,Greta Gerwig
+180,Movie 180,Sci-Fi|Animation|Thriller,2018,5.1,Christopher Nolan
+181, Movie 181,Fantasy | Romance,1991,9.3,Bong Joon Ho
+182,Movie 182,"Comedy , Action",1992,8.1,James Cameron
+183,Movie 183,"Crime,Fantasy,Sci-Fi",2005,8.1,
+184, Movie 184,Adventure | Sci-Fi,2009,7.8,James Cameron
+185,Movie 185,Comedy | Animation,1989,6.4,Quentin Tarantino
+186,Movie 186,"Crime,Fantasy,Action",2023,5.2,Ridley Scott
+187,Movie 187 ,Horror,2021,9.5,Taika Waititi
+188,Movie 188,Action | Animation,1985,4.5,Taika Waititi
+189, Movie 189,,1994,5.2,Steven Spielberg
+190,Movie 190,Romance | Comedy | Thriller,2020,5.9,Quentin Tarantino
+191,Movie 191 ,Crime|Mystery|Action,1992,8.2,Christopher Nolan
+192,Movie 192,"Horror,Action",2024,6.5,Denis Villeneuve
+193, Movie 193,Mystery,2014,,Bong Joon Ho
+194,Movie 194,"Romance,Action",2005,7.7,Bong Joon Ho
+195,Movie 195,Action,1997,5.8,Denis Villeneuve
+196,Movie 196,Drama|Fantasy,2024,7.2,Greta Gerwig
+197,Movie 197,Mystery | Romance | Horror,2002,8.5,Greta Gerwig
+198,Movie 198,Crime,2005,9.1,Martin Scorsese
+199, Movie 199,"Drama,Horror,Comedy",1998,7.7,Quentin Tarantino
+200, Movie 200,Fantasy,1995,9.4,Bong Joon Ho
+201,Movie 201,Crime|Animation,2022,,James Cameron
+202,Movie 202,Mystery|Animation,1998,7.1,Patty Jenkins
+203,Movie 203,"Crime , Thriller",2021,8.6,James Cameron
+204,Movie 204,"Mystery,Romance",1981,6.6,Patty Jenkins
+205,Movie 205,"Adventure,Drama,Crime",2019,7.1,Greta Gerwig
+206,Movie 206,Horror|Action,2011,7.1,Greta Gerwig
+207,Movie 207,Thriller | Sci-Fi,1990,8.5,Greta Gerwig
+208,Movie 208,"Mystery , Romance , Horror",2000,7.8,Bong Joon Ho
+209,Movie 209,Fantasy | Romance,2013,7.4,Patty Jenkins
+210,Movie 210 ,"Thriller , Action",2004,,Ridley Scott
+211,Movie 211,"Mystery , Thriller",2014,5.3,Steven Spielberg
+212,Movie 212,"Thriller,Animation",1986,,Chloe Zhao
+213,Movie 213,Mystery,1995,7.3,Martin Scorsese
+214,Movie 214,Comedy|Adventure,1992,,Martin Scorsese
+215,Movie 215 ,Comedy,1998,6.2,Quentin Tarantino
+216, Movie 216,Animation,2023,7.1,Bong Joon Ho
+217, Movie 217 ,Crime|Drama|Sci-Fi,1988,,Ridley Scott
+218,Movie 218,"Action , Comedy , Adventure",2013,8.0,Steven Spielberg
+219, Movie 219,Romance,1982,7.1,Taika Waititi
+220,Movie 220,"Adventure,Crime,Mystery",1995,6.1,
+221,Movie 221,Horror,1990,7.6,James Cameron
+222,Movie 222,,1980,7.4,Taika Waititi
+223,Movie 223,Romance,1986,8.0,James Cameron
+224,Movie 224,"Action , Mystery",2013,5.6,Chloe Zhao
+225,Movie 225,"Romance,Mystery,Thriller",1983,5.3,Chloe Zhao
+226,Movie 226 ,Romance | Crime,1983,5.7,Martin Scorsese
+227, Movie 227,Animation,1980,7.8,
+228,Movie 228,Comedy,1984,5.6,Ridley Scott
+229,Movie 229,Crime | Horror,2019,8.9,Ridley Scott
+230,Movie 230,"Crime,Thriller,Romance",2011,5.1,Ridley Scott
+231,Movie 231,Comedy | Crime | Fantasy,2006,6.5,Greta Gerwig
+232,Movie 232,"Adventure,Thriller",2017,5.6,Taika Waititi
+233,Movie 233,Drama|Sci-Fi,1993,9.0,Chloe Zhao
+234,Movie 234,Comedy | Adventure | Thriller,2005,6.2,Bong Joon Ho
+235,Movie 235,Adventure|Mystery,2002,,Bong Joon Ho
+236,Movie 236,Thriller|Crime,1997,,Quentin Tarantino
+237,Movie 237,Fantasy,1982,5.4,Denis Villeneuve
+238,Movie 238,Romance,2002,5.3,
+239,Movie 239,Sci-Fi | Thriller,1988,,Chloe Zhao
+240,Movie 240,Adventure|Sci-Fi,2002,5.8,Martin Scorsese
+241, Movie 241,"Comedy,Drama,Sci-Fi",2008,6.5,Greta Gerwig
+242,Movie 242,Animation|Sci-Fi,1992,9.0,Quentin Tarantino
+243,Movie 243,Sci-Fi,1996,7.3,Chloe Zhao
+244,Movie 244,"Sci-Fi,Adventure,Drama",2012,,Taika Waititi
+245,Movie 245,"Crime , Animation , Adventure",2011,5.1,Christopher Nolan
+246,Movie 246,,2014,5.2,Quentin Tarantino
+247,Movie 247,Adventure|Horror,2015,8.1,Bong Joon Ho
+248,Movie 248,Romance,2002,7.1,Chloe Zhao
+249,Movie 249,Action | Animation,1992,9.4,Patty Jenkins
+250,Movie 250 ,Sci-Fi,2022,9.0,Christopher Nolan
+251,Movie 251,"Comedy,Sci-Fi,Drama",2009,5.6,Quentin Tarantino
+252,Movie 252,"Mystery,Animation",2020,9.4,Quentin Tarantino
+253,Movie 253,,1999,4.9,James Cameron
+254,Movie 254,Drama | Crime | Animation,1996,9.4,Patty Jenkins
+255,Movie 255,"Comedy,Action",1998,4.9,Martin Scorsese
+256,Movie 256,Crime | Fantasy | Action,2019,4.6,Steven Spielberg
+257, Movie 257,Comedy|Crime,2005,8.1,
+258,Movie 258,Action,2015,5.6,Chloe Zhao
+259,Movie 259,Adventure,2013,9.4,Christopher Nolan
+260, Movie 260,Action,2017,7.8,Greta Gerwig
+261,Movie 261,"Action , Comedy",2016,9.3,Denis Villeneuve
+262,Movie 262,Drama,2019,7.4,Steven Spielberg
+263,Movie 263 ,Crime,1987,6.3,Denis Villeneuve
+264, Movie 264,Horror,2024,6.1,Quentin Tarantino
+265,Movie 265 ,"Drama , Mystery , Crime",1987,7.6,Steven Spielberg
+266,Movie 266,Action,2012,6.2,James Cameron
+267,Movie 267,Sci-Fi,2006,5.2,Quentin Tarantino
+268,Movie 268,Drama,2005,8.0,Patty Jenkins
+269,Movie 269,Drama,1996,6.6,James Cameron
+270,Movie 270,"Action,Comedy,Mystery",2009,6.1,Denis Villeneuve
+271,Movie 271,"Romance,Thriller,Action",1997,5.9,Steven Spielberg
+272, Movie 272,Fantasy,2014,,Ridley Scott
+273,Movie 273,"Drama , Fantasy",1982,9.0,Taika Waititi
+274, Movie 274,Adventure,2022,5.1,Steven Spielberg
+275,Movie 275,,2023,7.9,Martin Scorsese
+276,Movie 276 ,"Thriller , Horror , Action",1980,7.0,Chloe Zhao
+277,Movie 277,"Fantasy , Drama",1990,9.2,Christopher Nolan
+278, Movie 278,Adventure,1994,5.3,James Cameron
+279,Movie 279,"Horror , Comedy , Romance",2011,8.8,Chloe Zhao
+280,Movie 280,"Sci-Fi , Drama , Romance",2006,9.2,Martin Scorsese
+281,Movie 281,,1997,9.4,
+282,Movie 282,Comedy | Horror,2008,4.9,James Cameron
+283,Movie 283,Romance|Thriller|Animation,1985,6.4,Ridley Scott
+284,Movie 284 ,"Drama , Romance",2016,9.0,Greta Gerwig
+285,Movie 285,"Thriller , Sci-Fi , Action",1985,7.5,Taika Waititi
+286,Movie 286,Sci-Fi | Mystery | Animation,2002,5.8,Chloe Zhao
+287, Movie 287,Adventure,1990,6.1,Christopher Nolan
+288,Movie 288 ,"Action , Drama",2020,9.3,Martin Scorsese
+289,Movie 289,"Adventure , Fantasy",1983,5.7,Patty Jenkins
+290,Movie 290,Mystery,2002,5.3,Patty Jenkins
+291,Movie 291 ,Thriller,2004,5.9,
+292,Movie 292,Comedy|Action,1993,6.5,Denis Villeneuve
+293, Movie 293,"Sci-Fi,Fantasy,Romance",1998,6.8,Ridley Scott
+294, Movie 294 ,"Horror , Romance , Drama",1993,4.7,
+295,Movie 295,Action,2001,,Martin Scorsese
+296,Movie 296,"Sci-Fi,Romance",2021,5.2,
+297, Movie 297,Adventure|Romance|Mystery,2003,7.4,Christopher Nolan
+298,Movie 298,Sci-Fi|Animation|Romance,2013,5.8,Martin Scorsese
+299,Movie 299,Adventure,2023,9.0,Steven Spielberg
+300,Movie 300,"Mystery,Drama",1985,7.3,Quentin Tarantino
+301,Movie 301,"Sci-Fi,Romance",1996,6.6,James Cameron
+302, Movie 302,Thriller,2008,5.2,Denis Villeneuve
+303,Movie 303,Adventure|Action,1997,7.5,Martin Scorsese
+304,Movie 304,Comedy,2001,5.9,Ridley Scott
+305,Movie 305,Horror | Thriller,1981,6.2,Greta Gerwig
+306,Movie 306,Romance|Sci-Fi,2017,8.2,Taika Waititi
+307,Movie 307 ,Comedy|Mystery|Adventure,2017,7.6,Bong Joon Ho
+308, Movie 308,"Animation,Romance,Horror",2008,8.5,Taika Waititi
+309,Movie 309,Crime,1983,7.6,Taika Waititi
+310,Movie 310 ,Animation | Thriller | Drama,1999,5.1,Taika Waititi
+311,Movie 311,Romance | Thriller,2003,8.9,Greta Gerwig
+312,Movie 312,Sci-Fi|Crime|Horror,2017,7.5,
+313, Movie 313,Thriller|Drama,1994,9.3,Quentin Tarantino
+314,Movie 314,Fantasy,1997,5.2,Greta Gerwig
+315,Movie 315,Thriller,2022,7.0,Steven Spielberg
+316,Movie 316,Sci-Fi,1991,6.6,Chloe Zhao
+317, Movie 317,"Drama,Adventure",2016,5.2,Chloe Zhao
+318, Movie 318,,2011,6.0,Chloe Zhao
+319,Movie 319 ,Adventure,1985,8.9,Christopher Nolan
+320, Movie 320,Comedy|Thriller|Adventure,2011,6.6,Christopher Nolan
+321,Movie 321,Fantasy,1997,6.9,Taika Waititi
+322,Movie 322 ,Comedy,2007,5.3,Martin Scorsese
+323,Movie 323,"Comedy , Adventure , Fantasy",2011,6.6,Greta Gerwig
+324,Movie 324 ,Crime,2010,5.8,Denis Villeneuve
+325,Movie 325,Action,1999,5.9,Bong Joon Ho
+326, Movie 326,Comedy|Animation|Romance,1986,7.0,James Cameron
+327,Movie 327,Comedy,1989,6.4,Greta Gerwig
+328,Movie 328,Romance,2022,6.9,Chloe Zhao
+329,Movie 329,Crime | Drama | Sci-Fi,2004,8.3,Patty Jenkins
+330,Movie 330,,1993,9.1,Christopher Nolan
+331, Movie 331,"Action , Drama",1993,5.9,Denis Villeneuve
+332,Movie 332,"Horror,Thriller",2012,4.9,Ridley Scott
+333,Movie 333 ,"Mystery , Horror , Adventure",1982,7.9,Bong Joon Ho
+334,Movie 334,Mystery|Crime,1981,6.5,Denis Villeneuve
+335,Movie 335,"Mystery , Romance , Action",2005,4.9,Taika Waititi
+336,Movie 336,Drama | Thriller | Crime,1985,7.1,Taika Waititi
+337,Movie 337,Crime,2009,7.8,Steven Spielberg
+338,Movie 338,"Horror,Crime",2010,8.4,
+339,Movie 339,Horror,2009,6.0,
+340, Movie 340,Drama | Comedy,2024,5.3,Ridley Scott
+341, Movie 341 ,Mystery,1980,5.0,Taika Waititi
+342, Movie 342,"Thriller,Action,Sci-Fi",1989,5.0,Steven Spielberg
+343,Movie 343,Romance | Mystery | Thriller,1995,5.3,Bong Joon Ho
+344,Movie 344,"Action , Mystery , Thriller",2017,5.1,Steven Spielberg
+345,Movie 345,Comedy|Adventure,2008,8.6,Taika Waititi
+346,Movie 346,"Thriller,Horror",1992,,
+347,Movie 347,Fantasy|Horror,2021,8.8,Denis Villeneuve
+348,Movie 348 ,Drama,2018,,Greta Gerwig
+349,Movie 349,"Thriller , Comedy , Action",2004,8.0,James Cameron
+350,Movie 350,,1984,6.5,Christopher Nolan
+351, Movie 351,Drama | Horror,2019,,Martin Scorsese
+352,Movie 352,"Comedy,Sci-Fi,Action",2019,7.8,Taika Waititi
+353,Movie 353,"Horror,Sci-Fi,Thriller",1983,4.6,Ridley Scott
+354,Movie 354,Horror | Adventure,2019,,Taika Waititi
+355,Movie 355,"Crime,Animation",1996,8.8,Greta Gerwig
+356,Movie 356,"Sci-Fi , Animation , Horror",2022,5.5,
+357,Movie 357,Sci-Fi,1994,4.6,Ridley Scott
+358,Movie 358,"Sci-Fi , Fantasy",1992,5.4,Quentin Tarantino
+359,Movie 359,Adventure | Romance,2005,8.7,Ridley Scott
+360,Movie 360,"Drama,Fantasy,Adventure",1980,,Ridley Scott
+361, Movie 361,"Action , Adventure",1985,8.8,Greta Gerwig
+362,Movie 362,Adventure | Animation | Fantasy,2013,7.5,Chloe Zhao
+363, Movie 363,,1998,7.4,Greta Gerwig
+364,Movie 364 ,"Action,Romance",1991,7.0,Patty Jenkins
+365,Movie 365 ,Drama,1980,8.6,Patty Jenkins
+366,Movie 366,Sci-Fi,1990,7.9,Greta Gerwig
+367,Movie 367,"Romance , Drama",1981,5.8,Christopher Nolan
+368,Movie 368,"Sci-Fi,Fantasy,Horror",2019,9.4,Denis Villeneuve
+369,Movie 369,Sci-Fi,2022,5.1,Quentin Tarantino
+370,Movie 370,Adventure | Action,2004,9.1,Taika Waititi
+371,Movie 371,Drama,2016,4.8,Steven Spielberg
+372,Movie 372,Sci-Fi,1981,8.3,Chloe Zhao
+373,Movie 373,Crime,1997,8.9,Martin Scorsese
+374, Movie 374,Adventure,1994,8.7,Chloe Zhao
+375,Movie 375,"Adventure,Mystery,Sci-Fi",2008,9.4,Chloe Zhao
+376,Movie 376,Drama,2003,9.0,James Cameron
+377,Movie 377 ,Action | Thriller | Sci-Fi,2007,,Greta Gerwig
+378,Movie 378,Crime | Comedy,2009,4.6,Christopher Nolan
+379,Movie 379,Fantasy|Adventure|Horror,1982,7.0,Bong Joon Ho
+380,Movie 380,Horror | Animation | Adventure,1997,7.2,Taika Waititi
+381,Movie 381,Sci-Fi | Adventure,1996,6.3,Greta Gerwig
+382,Movie 382,"Mystery , Drama , Sci-Fi",2017,5.2,Denis Villeneuve
+383,Movie 383 ,Horror|Adventure,2010,9.1,Bong Joon Ho
+384,Movie 384 ,"Animation,Comedy,Romance",2017,5.3,Denis Villeneuve
+385,Movie 385,Animation|Horror|Adventure,2013,4.6,Ridley Scott
+386,Movie 386,"Thriller , Fantasy , Action",2000,,Taika Waititi
+387,Movie 387,"Adventure,Romance",2019,9.1,Greta Gerwig
+388,Movie 388,Horror | Adventure | Romance,2021,9.0,
+389,Movie 389 ,Romance|Sci-Fi,2001,6.0,Quentin Tarantino
+390,Movie 390,Fantasy|Mystery|Adventure,2021,7.3,Patty Jenkins
+391, Movie 391 ,Action,2006,5.2,Quentin Tarantino
+392,Movie 392,Crime|Mystery,2022,8.2,Chloe Zhao
+393,Movie 393 ,"Horror , Romance , Action",1982,8.6,Steven Spielberg
+394,Movie 394,Animation,2018,7.7,Martin Scorsese
+395,Movie 395,"Action , Adventure , Thriller",1988,5.8,Chloe Zhao
+396,Movie 396,Crime,2020,4.8,
+397,Movie 397 ,"Animation , Drama",1988,6.9,Steven Spielberg
+398,Movie 398,Drama,1998,6.0,James Cameron
+399,Movie 399,Horror,2021,4.5,Denis Villeneuve
+400,Movie 400,Fantasy|Action,2011,4.8,Chloe Zhao
+401,Movie 401,"Action,Crime,Mystery",2007,5.7,Martin Scorsese
+402,Movie 402,"Romance,Animation,Action",1992,,Martin Scorsese
+403,Movie 403,Horror,2000,8.4,Chloe Zhao
+404,Movie 404 ,"Romance , Animation , Thriller",2016,8.7,Patty Jenkins
+405,Movie 405,"Crime , Mystery , Romance",1998,6.1,Christopher Nolan
+406,Movie 406,Sci-Fi|Comedy|Crime,2010,5.7,Quentin Tarantino
+407,Movie 407,"Horror , Animation",1989,4.6,Taika Waititi
+408,Movie 408 ,Comedy,2022,6.6,Martin Scorsese
+409,Movie 409 ,Animation,1986,7.9,James Cameron
+410,Movie 410,,2004,9.2,James Cameron
+411, Movie 411,Crime | Horror,1990,7.6,Greta Gerwig
+412,Movie 412,Comedy | Sci-Fi,2016,7.6,Ridley Scott
+413,Movie 413,,2022,8.8,Quentin Tarantino
+414, Movie 414,"Sci-Fi , Drama",2002,6.7,Christopher Nolan
+415,Movie 415,"Romance,Animation",1985,4.7,Christopher Nolan
+416,Movie 416,Romance | Fantasy,2011,5.5,Denis Villeneuve
+417,Movie 417,"Mystery,Drama",2000,8.0,Chloe Zhao
+418,Movie 418,"Animation,Crime,Comedy",1999,7.6,Greta Gerwig
+419,Movie 419,Adventure,2000,7.5,Quentin Tarantino
+420, Movie 420,"Action,Fantasy",2021,5.5,Steven Spielberg
+421, Movie 421,Animation,1987,9.1,Chloe Zhao
+422,Movie 422,"Horror,Animation,Drama",2018,6.6,Quentin Tarantino
+423, Movie 423,Horror,1983,5.1,Quentin Tarantino
+424,Movie 424,Drama,2004,7.4,Christopher Nolan
+425,Movie 425,Mystery|Drama,2022,6.3,Ridley Scott
+426,Movie 426,"Animation , Horror , Action",1988,,James Cameron
+427,Movie 427,"Drama,Comedy",2013,8.2,James Cameron
+428,Movie 428 ,Sci-Fi,1993,5.6,Christopher Nolan
+429, Movie 429,"Crime,Comedy",1993,6.1,Bong Joon Ho
+430, Movie 430,Sci-Fi | Animation,2022,,Martin Scorsese
+431,Movie 431,"Animation , Sci-Fi",1998,5.6,Martin Scorsese
+432,Movie 432 ,Thriller|Action,1980,6.6,Steven Spielberg
+433,Movie 433,"Mystery,Fantasy",2006,4.7,Chloe Zhao
+434,Movie 434 ,"Drama,Horror",1987,7.0,Greta Gerwig
+435,Movie 435,Fantasy | Crime | Thriller,1983,7.9,James Cameron
+436,Movie 436,,1987,5.8,Chloe Zhao
+437,Movie 437,"Fantasy , Animation , Romance",2017,7.8,Greta Gerwig
+438, Movie 438,Fantasy|Animation|Crime,2016,5.5,Taika Waititi
+439,Movie 439,"Crime , Animation",1990,8.7,Steven Spielberg
+440,Movie 440,,2014,8.9,James Cameron
+441,Movie 441,Animation,2002,7.7,Steven Spielberg
+442,Movie 442,Horror,1991,6.8,Christopher Nolan
+443,Movie 443 ,"Drama , Horror",2017,8.7,Quentin Tarantino
+444,Movie 444,"Romance , Adventure",1997,7.1,James Cameron
+445,Movie 445,Fantasy|Horror,2020,9.0,Bong Joon Ho
+446,Movie 446,"Comedy , Drama",2017,5.7,Martin Scorsese
+447,Movie 447,Romance,1989,6.8,Greta Gerwig
+448,Movie 448,"Animation,Romance,Adventure",1989,7.4,James Cameron
+449,Movie 449,Sci-Fi,2003,8.4,Quentin Tarantino
+450,Movie 450,"Horror , Animation , Drama",1986,7.1,Patty Jenkins
+451,Movie 451 ,"Fantasy,Action",2011,8.6,Steven Spielberg
+452, Movie 452 ,Drama,1985,6.7,Martin Scorsese
+453,Movie 453,"Adventure,Mystery,Crime",1995,5.1,Chloe Zhao
+454,Movie 454,"Action , Animation",1980,4.5,Chloe Zhao
+455,Movie 455,"Drama , Sci-Fi , Animation",2021,7.7,Chloe Zhao
+456,Movie 456,"Drama,Mystery",2014,,Chloe Zhao
+457,Movie 457 ,Horror | Sci-Fi | Romance,2010,9.3,Ridley Scott
+458,Movie 458,"Sci-Fi , Animation",2005,6.6,Patty Jenkins
+459,Movie 459,Mystery | Fantasy | Crime,2014,4.7,Taika Waititi
+460, Movie 460,Horror,1986,9.1,Greta Gerwig
+461, Movie 461,"Mystery,Action",2008,4.9,Denis Villeneuve
+462, Movie 462,Action,1991,5.4,James Cameron
+463,Movie 463 ,Sci-Fi|Mystery,1998,8.1,Patty Jenkins
+464,Movie 464,Crime | Horror | Fantasy,2002,6.9,Ridley Scott
+465, Movie 465,Sci-Fi|Animation,2014,,Chloe Zhao
+466,Movie 466,Sci-Fi | Romance,1980,8.2,Greta Gerwig
+467,Movie 467,"Thriller,Mystery,Comedy",1984,5.5,Steven Spielberg
+468,Movie 468,Fantasy | Adventure,1986,8.1,Christopher Nolan
+469, Movie 469,"Fantasy , Horror , Drama",1996,6.6,Martin Scorsese
+470,Movie 470 ,Drama,1987,6.3,Taika Waititi
+471, Movie 471,Adventure|Mystery|Crime,1995,8.1,James Cameron
+472,Movie 472,Fantasy|Mystery,1983,6.3,Chloe Zhao
+473,Movie 473,Fantasy,1994,5.3,Bong Joon Ho
+474,Movie 474,"Horror,Romance",1986,7.3,Denis Villeneuve
+475, Movie 475,"Crime , Horror , Romance",2014,6.6,James Cameron
+476,Movie 476,Crime|Fantasy,2003,4.9,Patty Jenkins
+477,Movie 477,"Sci-Fi , Crime , Action",2005,7.7,Steven Spielberg
+478,Movie 478,"Romance , Animation",2019,,Martin Scorsese
+479,Movie 479,Adventure|Horror|Romance,1989,6.4,Christopher Nolan
+480,Movie 480 ,"Romance,Comedy",2023,8.8,James Cameron
+481,Movie 481 ,"Adventure , Crime",2024,8.5,Chloe Zhao
+482,Movie 482,Mystery|Animation,2015,7.3,James Cameron
+483,Movie 483,"Horror,Drama",1981,5.6,Patty Jenkins
+484,Movie 484,"Adventure , Sci-Fi , Comedy",2016,7.5,Patty Jenkins
+485,Movie 485,Fantasy|Sci-Fi|Crime,2006,6.5,Chloe Zhao
+486,Movie 486 ,Mystery,1987,5.3,Greta Gerwig
+487,Movie 487,Fantasy | Crime,2023,,Quentin Tarantino
+488,Movie 488,Thriller,2009,6.4,Denis Villeneuve
+489,Movie 489 ,Thriller,2017,8.2,Quentin Tarantino
+490,Movie 490,"Sci-Fi,Fantasy",2017,8.9,
+491,Movie 491,Animation | Comedy | Fantasy,2002,6.8,Greta Gerwig
+492,Movie 492,"Romance,Animation",1984,6.2,Patty Jenkins
+493,Movie 493 ,"Adventure,Romance",1997,7.6,Taika Waititi
+494,Movie 494,"Sci-Fi,Romance",2000,7.8,Bong Joon Ho
+495,Movie 495,"Drama , Romance , Mystery",2000,4.8,Steven Spielberg
+496,Movie 496,Romance,1986,7.3,Christopher Nolan
+497,Movie 497,,1980,7.7,Greta Gerwig
+498, Movie 498,Thriller | Mystery | Horror,2021,6.0,Patty Jenkins
+499,Movie 499,"Thriller,Romance",1981,7.3,Taika Waititi
+500,Movie 500,Sci-Fi | Drama,2009,9.4,Greta Gerwig
+501,Movie 501,"Adventure,Horror,Crime",2024,7.5,Patty Jenkins
+502,Movie 502,Comedy,2015,,Denis Villeneuve
+503,Movie 503 ,Drama | Fantasy,2022,6.5,Patty Jenkins
+504,Movie 504 ,,2020,4.7,Denis Villeneuve
+505,Movie 505,"Sci-Fi , Animation",1990,6.7,Christopher Nolan
+506,Movie 506,"Adventure , Action , Romance",2000,9.2,Patty Jenkins
+507,Movie 507,"Action,Adventure,Mystery",1984,6.4,Quentin Tarantino
+508,Movie 508 ,"Comedy , Drama",2015,4.5,Martin Scorsese
+509,Movie 509,"Horror , Drama , Thriller",2010,6.5,Denis Villeneuve
+510,Movie 510 ,"Adventure , Animation , Horror",1987,5.0,Greta Gerwig
+511,Movie 511,Animation|Crime|Action,1999,5.6,Steven Spielberg
+512,Movie 512 ,Comedy | Adventure,2015,7.9,Ridley Scott
+513,Movie 513,"Drama,Action,Sci-Fi",1987,6.1,Chloe Zhao
+514, Movie 514 ,Romance | Crime | Adventure,2021,5.4,Taika Waititi
+515, Movie 515,Drama,2004,7.4,Taika Waititi
+516,Movie 516,Romance,2015,9.3,Christopher Nolan
+517,Movie 517,Drama | Thriller | Horror,2009,6.6,Bong Joon Ho
+518,Movie 518 ,Drama | Mystery,2006,6.9,Bong Joon Ho
+519,Movie 519,Crime|Romance,2022,5.9,Chloe Zhao
+520,Movie 520,"Drama , Adventure , Action",2010,5.1,Denis Villeneuve
+521,Movie 521 ,"Thriller,Crime,Sci-Fi",2012,8.3,Christopher Nolan
+522,Movie 522 ,"Animation,Action",2000,7.6,Chloe Zhao
+523,Movie 523,Action,2001,8.8,Taika Waititi
+524,Movie 524,,2001,9.1,Ridley Scott
+525,Movie 525,Sci-Fi,2024,5.7,Ridley Scott
+526,Movie 526,Animation,1987,5.8,Christopher Nolan
+527,Movie 527,"Adventure , Horror",1998,7.0,Patty Jenkins
+528,Movie 528,Drama,1993,6.8,Denis Villeneuve
+529,Movie 529,Fantasy,1986,7.6,Christopher Nolan
+530,Movie 530,Thriller | Horror | Romance,2020,9.2,Martin Scorsese
+531,Movie 531,"Comedy,Drama",2018,6.0,Denis Villeneuve
+532,Movie 532 ,,1987,6.1,Quentin Tarantino
+533,Movie 533 ,"Thriller,Comedy",2008,6.5,Chloe Zhao
+534,Movie 534,Crime | Horror,1992,,James Cameron
+535,Movie 535,Animation,2005,8.8,James Cameron
+536,Movie 536,"Adventure,Animation,Thriller",2016,5.2,Patty Jenkins
+537,Movie 537,"Thriller , Mystery , Comedy",1983,4.9,Steven Spielberg
+538,Movie 538,Sci-Fi | Action | Crime,1989,5.5,Quentin Tarantino
+539,Movie 539,Drama | Fantasy,1997,,Quentin Tarantino
+540,Movie 540,Comedy | Sci-Fi | Adventure,2006,4.5,Christopher Nolan
+541,Movie 541,"Horror,Animation,Comedy",2018,8.7,Ridley Scott
+542,Movie 542,Horror,1983,5.7,Patty Jenkins
+543, Movie 543,Animation|Horror|Adventure,1987,6.0,Taika Waititi
+544, Movie 544,"Drama , Sci-Fi",2010,9.2,Christopher Nolan
+545,Movie 545,Sci-Fi,2019,7.3,
+546,Movie 546,Action|Sci-Fi,2023,7.6,Denis Villeneuve
+547,Movie 547,Sci-Fi,1993,5.9,Ridley Scott
+548,Movie 548,Thriller|Crime,2024,5.0,Martin Scorsese
+549,Movie 549 ,,2000,7.5,Greta Gerwig
+550,Movie 550 ,Comedy | Thriller,2014,7.7,Greta Gerwig
