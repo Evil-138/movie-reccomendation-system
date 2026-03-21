@@ -1,48 +1,45 @@
 import pandas as pd
-from sklearn.feature_extraction.text import CountVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
 
 # Load dataset
 movies = pd.read_csv("movies_550_messy_dataset.csv")
 
-# Clean column names
+# Clean data
 movies.columns = movies.columns.str.strip().str.lower()
-
-# Fill missing genres
-movies["genres"] = movies["genres"].fillna("")
-
-# Remove extra spaces in titles
+movies["genres"] = movies["genres"].fillna("").str.lower()
 movies["title"] = movies["title"].str.strip()
 
-# Convert genres to vectors
-vectorizer = CountVectorizer(token_pattern=r"[^|, ]+")
-genre_matrix = vectorizer.fit_transform(movies["genres"])
+# ⚠️ change this if needed
+movies["rating"] = pd.to_numeric(movies["rating"], errors="coerce")
 
-# Compute cosine similarity
-similarity = cosine_similarity(genre_matrix)
+movies = movies.dropna(subset=["rating"])
 
-# Recommendation function
-def recommend(movie_title):
+# 🔥 Recommendation function
+def recommend(genre, min_rating):
+    genre = genre.lower()
 
-    movie_title = movie_title.strip()
+    filtered = movies[movies["genres"].str.contains(genre)]
+    filtered = filtered[filtered["rating"] >= min_rating]
 
-    if movie_title not in movies["title"].values:
+    filtered = filtered.sort_values(by="rating", ascending=False)
+
+    top = filtered.head(10)
+
+    if top.empty:
+        print("❌ No movies found")
         return
 
-    movie_index = movies[movies["title"] == movie_title].index[0]
+    print(f"\n🎬 Top Movies for {genre} (Rating ≥ {min_rating}):\n")
 
-    similarity_scores = list(enumerate(similarity[movie_index]))
+    for _, row in top.iterrows():
+        print(f"⭐ {row['title']} | Rating: {row['rating']}")
 
-    sorted_scores = sorted(similarity_scores, key=lambda x: x[1], reverse=True)
+# 🔥 USER INPUT
+while True:
+    genre = input("\nEnter Genre (or exit): ")
 
-    top_movies = sorted_scores[1:6]
+    if genre.lower() == "exit":
+        break
 
-    print("\nTop 5 Recommended Movies:\n")
+    rating = float(input("Enter minimum rating: "))
 
-    for i in top_movies:
-        print(movies.iloc[i[0]].title)
-
-# User input
-movie_name = input("Enter a movie name: ")
-
-recommend(movie_name)
+    recommend(genre, rating)
